@@ -12,7 +12,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install --upgrade pip pyinstaller
-      - run: pyinstaller --onefile --windowed --name HedefiYakala main_fixed.py
+      - run: pyinstaller --onefile --windowed --name HedefiYakala main_teknik_duzeltilmis.py
       - uses: actions/upload-artifact@v4
         with:
           name: HedefiYakala-Windows
